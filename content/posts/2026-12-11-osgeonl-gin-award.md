@@ -1,8 +1,8 @@
 ---
-title: Vote for OSGeo.nl
+title: OSGeo.nl won Geo Prestige Award
 author: Just van den Broecke
 type: post
-date: 2026-12-11T08:00:00+00:00
+date: 2026-12-11T09:00:00+00:00
 excerpt: "OSGeo.nl has won with the most important geo-award within The Netherlands: the Geo Prestige Award 2026. Many thanks for your vote!"
 url: /award-osgeonl-2026/
 featured_image: uploads/2026/osgeonl-gin-award-team.jpg
